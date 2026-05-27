@@ -1,0 +1,7 @@
+## Required python libraries
+- Pandas
+- NumPy
+- statsmodels
+- scipy
+- matplotlib
+- seaborn
